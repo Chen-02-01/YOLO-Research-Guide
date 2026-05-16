@@ -1,0 +1,4 @@
+interface:
+  display_name: "YOLO Research Guide"
+  short_description: "中文引导完成通用 YOLO 课题技术流程"
+  default_prompt: "Use $yolo-research-guide to guide me through a YOLO research project step by step."
